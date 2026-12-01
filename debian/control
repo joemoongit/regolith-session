@@ -50,6 +50,8 @@ Suggests:
     update-manager,
     software-properties-gtk
 Provides: regolith-desktop-session
+Breaks: regolith-system-ubuntu (<< 1.1.1~)
+Replaces: regolith-system-ubuntu (<< 1.1.1~)
 Conflicts: session-shortcuts
 Description: Regolith customized gnome-flashback session
  This package contains the desktop and xsession configuration
